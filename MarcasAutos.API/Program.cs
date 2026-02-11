@@ -47,8 +47,12 @@ app.MapGet("/Autos", async ([FromServices] IServiceManager manager, Cancellation
 app.MapGet("/Autos/{Id}", async (Guid id, [FromServices] IServiceManager manager, CancellationToken c) =>
 {
     var autoDb = await manager.MarcaAutoService.GetMarcaAutoById(id, trackChanges:false, c);
-    var autoDto = autoDb.Adapt<MarcaAutoDto>();
-    return autoDto;
+    
+    if(autoDb is null)
+        return Results.NotFound();
+    
+    return Results.Ok(autoDb.Adapt<MarcaAutoDto>());
+
 }).WithName("GetAutoById");
 
 app.Run();

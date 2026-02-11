@@ -2,9 +2,9 @@
   <Folder Name="/Solution Items/">
     <File Path="compose.yaml" />
   </Folder>
+  <Project Path="MarcaAutos.Test/MarcaAutos.Test.csproj" />
   <Project Path="MarcasAutos.API/MarcasAutos.API.csproj" />
   <Project Path="MarcasAutos.Application/MarcasAutos.Application.csproj" />
   <Project Path="MarcasAutos.Domain/MarcasAutos.Domain.csproj" />
   <Project Path="MarcasAutos.InfraStructure/MarcasAutos.InfraStructure.csproj" />
-  <Project Path="MarcasAutos.Test/MarcasAutos.Test.csproj" />
 </Solution>
