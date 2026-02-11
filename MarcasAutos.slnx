@@ -6,4 +6,5 @@
   <Project Path="MarcasAutos.Application/MarcasAutos.Application.csproj" />
   <Project Path="MarcasAutos.Domain/MarcasAutos.Domain.csproj" />
   <Project Path="MarcasAutos.InfraStructure/MarcasAutos.InfraStructure.csproj" />
+  <Project Path="MarcasAutos.Test/MarcasAutos.Test.csproj" />
 </Solution>

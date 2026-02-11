@@ -8,26 +8,22 @@ namespace MarcasAutos.API.ServiceExtensionsConfiguration;
 
 public static class ServiceExtensions
 {
-   extension(IServiceCollection services)
-   {
-      public void ConfigureContext(IConfiguration configuration)
-      {
-         services.AddDbContext<RepositoryContext>(opt =>
-         {
-            opt.UseNpgsql(configuration.GetConnectionString("DefaultConnection"), 
-               b => b.MigrationsAssembly("MarcasAutos.InfraStructure"));
-         });
-      }
+    public static void ConfigureContext(this IServiceCollection services, IConfiguration configuration)
+    {
+        services.AddDbContext<RepositoryContext>(opt =>
+        {
+            opt.UseNpgsql(configuration.GetConnectionString("DefaultConnection"),
+                b => b.MigrationsAssembly("MarcasAutos.InfraStructure"));
+        });
+    }
 
-      public void RegisterUnitOfWork()
-      {
-         services.AddScoped<IUnitOfWork, UnitOfWork>();
-      }
-      
-      public void RegisterServiceManager()
-      {
-         services.AddScoped<IServiceManager, ServiceManager>();
-      }
-      
-   }
+    public static void RegisterUnitOfWork(this IServiceCollection services)
+    {
+        services.AddScoped<IUnitOfWork, UnitOfWork>();
+    }
+
+    public static void RegisterServiceManager(this IServiceCollection services)
+    {
+        services.AddScoped<IServiceManager, ServiceManager>();
+    }
 }

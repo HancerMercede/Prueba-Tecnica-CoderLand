@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MarcasAutos.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d6d491983f9e9134bc58e60c0241a119ac98743d")]
 [assembly: System.Reflection.AssemblyProductAttribute("MarcasAutos.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MarcasAutos.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

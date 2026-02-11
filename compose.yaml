@@ -1,7 +1,43 @@
 ﻿services:
-  marcasautos.api:
+  db:
+    image: postgres:latest
+    container_name: marcasautos_db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: MarcasAutosDB
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql
+    networks:
+      - marcasautos_network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
     image: marcasautos.api
     build:
       context: .
       dockerfile: MarcasAutos.API/Dockerfile
+    container_name: marcasautos_api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Host=db;Port=5432;Database=MarcasAutosDB;Username=postgres;Password=postgres
+    ports:
+      - "8080:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - marcasautos_network
 
+volumes:
+  postgres_data:
+
+networks:
+  marcasautos_network:
+    driver: bridge

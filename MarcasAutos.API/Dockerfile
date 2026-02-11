@@ -1,21 +1,20 @@
-﻿FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS base
-USER $APP_UID
+﻿FROM mcr.microsoft.com/dotnet/aspnet:10.0-preview AS base
 WORKDIR /app
 EXPOSE 8080
-EXPOSE 8081
 
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
-ARG BUILD_CONFIGURATION=Release
+FROM mcr.microsoft.com/dotnet/sdk:10.0-preview AS build
 WORKDIR /src
 COPY ["MarcasAutos.API/MarcasAutos.API.csproj", "MarcasAutos.API/"]
+COPY ["MarcasAutos.InfraStructure/MarcasAutos.InfraStructure.csproj", "MarcasAutos.InfraStructure/"]
+COPY ["MarcasAutos.Domain/MarcasAutos.Domain.csproj", "MarcasAutos.Domain/"]
+COPY ["MarcasAutos.Application/MarcasAutos.Application.csproj", "MarcasAutos.Application/"]
 RUN dotnet restore "MarcasAutos.API/MarcasAutos.API.csproj"
 COPY . .
 WORKDIR "/src/MarcasAutos.API"
-RUN dotnet build "./MarcasAutos.API.csproj" -c $BUILD_CONFIGURATION -o /app/build
+RUN dotnet build -c Release -o /app/build
 
 FROM build AS publish
-ARG BUILD_CONFIGURATION=Release
-RUN dotnet publish "./MarcasAutos.API.csproj" -c $BUILD_CONFIGURATION -o /app/publish /p:UseAppHost=false
+RUN dotnet publish -c Release -o /app/publish
 
 FROM base AS final
 WORKDIR /app
