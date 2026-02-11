@@ -1,0 +1,11 @@
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Domain\bin\Debug\net10.0\MarcasAutos.Domain.deps.json
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Domain\bin\Debug\net10.0\MarcasAutos.Domain.dll
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Domain\bin\Debug\net10.0\MarcasAutos.Domain.pdb
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Domain\obj\Debug\net10.0\MarcasAutos.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Domain\obj\Debug\net10.0\MarcasAutos.Domain.AssemblyInfoInputs.cache
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Domain\obj\Debug\net10.0\MarcasAutos.Domain.AssemblyInfo.cs
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Domain\obj\Debug\net10.0\MarcasAutos.Domain.csproj.CoreCompileInputs.cache
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Domain\obj\Debug\net10.0\MarcasAutos.Domain.dll
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Domain\obj\Debug\net10.0\refint\MarcasAutos.Domain.dll
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Domain\obj\Debug\net10.0\MarcasAutos.Domain.pdb
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Domain\obj\Debug\net10.0\ref\MarcasAutos.Domain.dll

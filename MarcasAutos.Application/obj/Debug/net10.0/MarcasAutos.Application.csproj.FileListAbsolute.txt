@@ -1,0 +1,15 @@
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Application\bin\Debug\net10.0\MarcasAutos.Application.deps.json
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Application\bin\Debug\net10.0\MarcasAutos.Application.dll
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Application\bin\Debug\net10.0\MarcasAutos.Application.pdb
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Application\bin\Debug\net10.0\MarcasAutos.Domain.dll
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Application\bin\Debug\net10.0\MarcasAutos.Domain.pdb
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Application\obj\Debug\net10.0\MarcasAutos.Application.csproj.AssemblyReference.cache
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Application\obj\Debug\net10.0\MarcasAutos.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Application\obj\Debug\net10.0\MarcasAutos.Application.AssemblyInfoInputs.cache
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Application\obj\Debug\net10.0\MarcasAutos.Application.AssemblyInfo.cs
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Application\obj\Debug\net10.0\MarcasAutos.Application.csproj.CoreCompileInputs.cache
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Application\obj\Debug\net10.0\MarcasAu.F7114DB9.Up2Date
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Application\obj\Debug\net10.0\MarcasAutos.Application.dll
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Application\obj\Debug\net10.0\refint\MarcasAutos.Application.dll
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Application\obj\Debug\net10.0\MarcasAutos.Application.pdb
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.Application\obj\Debug\net10.0\ref\MarcasAutos.Application.dll

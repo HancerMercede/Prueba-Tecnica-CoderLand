@@ -1,0 +1,7 @@
+﻿services:
+  marcasautos.api:
+    image: marcasautos.api
+    build:
+      context: .
+      dockerfile: MarcasAutos.API/Dockerfile
+

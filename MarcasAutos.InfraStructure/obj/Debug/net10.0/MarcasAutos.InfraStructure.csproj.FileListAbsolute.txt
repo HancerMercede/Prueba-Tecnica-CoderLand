@@ -1,0 +1,17 @@
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\bin\Debug\net10.0\MarcasAutos.InfraStructure.deps.json
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\bin\Debug\net10.0\MarcasAutos.InfraStructure.runtimeconfig.json
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\bin\Debug\net10.0\MarcasAutos.InfraStructure.dll
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\bin\Debug\net10.0\MarcasAutos.InfraStructure.pdb
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\bin\Debug\net10.0\MarcasAutos.Domain.dll
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\bin\Debug\net10.0\MarcasAutos.Domain.pdb
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\obj\Debug\net10.0\MarcasAutos.InfraStructure.csproj.AssemblyReference.cache
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\obj\Debug\net10.0\MarcasAutos.InfraStructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\obj\Debug\net10.0\MarcasAutos.InfraStructure.AssemblyInfoInputs.cache
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\obj\Debug\net10.0\MarcasAutos.InfraStructure.AssemblyInfo.cs
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\obj\Debug\net10.0\MarcasAutos.InfraStructure.csproj.CoreCompileInputs.cache
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\obj\Debug\net10.0\MarcasAu.D14B02A0.Up2Date
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\obj\Debug\net10.0\MarcasAutos.InfraStructure.dll
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\obj\Debug\net10.0\refint\MarcasAutos.InfraStructure.dll
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\obj\Debug\net10.0\MarcasAutos.InfraStructure.pdb
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\obj\Debug\net10.0\MarcasAutos.InfraStructure.genruntimeconfig.cache
+E:\Pruebas tecnicas CoderLand\BackEndAutos\MarcasAutos.InfraStructure\obj\Debug\net10.0\ref\MarcasAutos.InfraStructure.dll
